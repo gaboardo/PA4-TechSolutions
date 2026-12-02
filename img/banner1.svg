@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f2b5c" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg)" />
+  <!-- Grid background decoration -->
+  <g stroke="#334155" stroke-width="1" opacity="0.4">
+    <path d="M0 100 H1200 M0 200 H1200 M0 300 H1200 M0 400 H1200 M0 500 H1200" />
+    <path d="M200 0 V600 M400 0 V600 M600 0 V600 M800 0 V600 M1000 0 V600" />
+  </g>
+  <!-- Geometric Tech elements -->
+  <circle cx="950" cy="300" r="180" fill="url(#glow)" opacity="0.15" />
+  <circle cx="950" cy="300" r="120" fill="none" stroke="#06b6d4" stroke-width="2" opacity="0.5" stroke-dasharray="10 5" />
+  <circle cx="950" cy="300" r="70" fill="none" stroke="#2563eb" stroke-width="4" />
+  <!-- Laptop / Code graphic -->
+  <rect x="800" y="210" width="300" height="180" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="3" />
+  <rect x="820" y="230" width="260" height="120" rx="6" fill="#090d16" />
+  <path d="M840 260 H940 M840 280 H980 M840 300 H900 M840 320 H950" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+  <circle cx="1020" cy="270" r="15" fill="#2563eb" />
+  <path d="M760 400 H1140 L1120 415 H780 Z" fill="#334155" />
+  <text x="100" y="280" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="52" fill="#ffffff">TechSolutions</text>
+  <text x="100" y="340" font-family="'Segoe UI', Roboto, sans-serif" font-weight="400" font-size="28" fill="#38bdf8">Transformación Digital &amp; Software de Alto Nivel</text>
+  <rect x="100" y="380" width="180" height="6" fill="url(#glow)" rx="3" />
+</svg>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacta a TechSolutions: formulario, horarios, tabla de tarifas y ubicación en San Isidro, Lima.">
+  <title>Contacto | TechSolutions</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-tech">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Tech<span>Solutions</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="productos.html">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item mt-3 mt-lg-0"><a class="btn btn-tech btn-sm" href="productos.html">Ver Servicios</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="page-header">
+      <div class="container">
+        <h1>Contacto</h1>
+        <p class="text-center">Cuéntanos tu proyecto, estamos listos para ayudarte a escalar.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ FORMULARIO + INFO ============ -->
+    <section>
+      <div class="container">
+        <div class="row g-5">
+          <article class="col-lg-7">
+            <div class="caja-form">
+              <h2 class="h3 mb-4">Escríbenos</h2>
+              <div id="mensajeForm"></div>
+              <form id="formContacto" class="form-tech needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="nombre" class="form-label">Nombre completo</label>
+                    <input type="text" class="form-control" id="nombre" placeholder="Tu nombre" required minlength="3">
+                    <div class="invalid-feedback">Ingresa tu nombre (mínimo 3 letras).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="correo" class="form-label">Correo electrónico</label>
+                    <input type="email" class="form-control" id="correo" placeholder="correo@ejemplo.com" required>
+                    <div class="invalid-feedback">Ingresa un correo válido.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="telefono" class="form-label">Teléfono / WhatsApp</label>
+                    <input type="tel" class="form-control" id="telefono" placeholder="999 999 999" pattern="[0-9 ]{9,12}">
+                    <div class="invalid-feedback">Usa solo números (9 a 12 dígitos).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="empresa" class="form-label">Empresa / Organización</label>
+                    <input type="text" class="form-control" id="empresa" placeholder="Nombre de tu empresa">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="servicio" class="form-label">Servicio de interés</label>
+                    <select class="form-select" id="servicio" required>
+                      <option value="" selected disabled>Selecciona una opción</option>
+                      <option>Desarrollo Web a Medida</option>
+                      <option>Apps Móviles Nativas e Híbridas</option>
+                      <option>Cloud Computing & DevOps</option>
+                      <option>Ciberseguridad y Cumplimiento</option>
+                      <option>Data Engineering & Analytics</option>
+                      <option>Startup Tech Pack (MVP)</option>
+                      <option>Otro / No estoy seguro</option>
+                    </select>
+                    <div class="invalid-feedback">Elige un servicio de interés.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="presupuesto" class="form-label">Rango de presupuesto estimado</label>
+                    <select class="form-select" id="presupuesto">
+                      <option value="" selected disabled>Selecciona un rango</option>
+                      <option>Menos de S/ 20,000</option>
+                      <option>S/ 20,000 - S/ 50,000</option>
+                      <option>S/ 50,000 - S/ 100,000</option>
+                      <option>S/ 100,000 - S/ 200,000</option>
+                      <option>Más de S/ 200,000</option>
+                      <option>Prefiero no decirlo</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label for="mensaje" class="form-label">Cuéntanos tu proyecto</label>
+                    <textarea class="form-control" id="mensaje" rows="5" placeholder="Describe tu idea, objetivos, timeline y cualquier detalle relevante..." required minlength="20"></textarea>
+                    <div class="invalid-feedback">Escribe un mensaje de al menos 20 caracteres.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="acepto" required>
+                      <label class="form-check-label" for="acepto">Acepto ser contactado por TechSolutions y he leído la <a href="#" class="alert-link">política de privacidad</a>.</label>
+                      <div class="invalid-feedback">Debes aceptar para continuar.</div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-tech">Enviar Mensaje</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </article>
+
+          <aside class="col-lg-5">
+            <h2 class="h3">Visítanos</h2>
+            <ul class="lista-check mb-4">
+              <li>Av. Javier Prado Este 4200, San Isidro, Lima</li>
+              <li>(01) 700-1234</li>
+              <li>hola@techsolutions.pe</li>
+              <li>Lunes a Viernes: 9:00 - 18:00</li>
+            </ul>
+
+            <!-- Tabla de información / tarifas -->
+            <div class="tabla-tech table-responsive">
+              <table class="table mb-0">
+                <caption class="px-3">Tarifas Referenciales por Hora de Consultoría</caption>
+                <thead>
+                  <tr><th>Perfil</th><th>Tarifa/Hora (USD)</th><th>Disponibilidad</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Arquitecto de Soluciones</td><td>$180</td><td>Bajo demanda</td></tr>
+                  <tr><td>Tech Lead / Senior Developer</td><td>$120</td><td>Dedicado / Parcial</td></tr>
+                  <tr><td>Full Stack Developer</td><td>$90</td><td>Dedicado / Parcial</td></tr>
+                  <tr><td>Mobile Developer (iOS/Android)</td><td>$100</td><td>Dedicado / Parcial</td></tr>
+                  <tr><td>DevOps / Cloud Engineer</td><td>$110</td><td>Dedicado / Parcial</td></tr>
+                  <tr><td>Security Specialist</td><td>$150</td><td>Bajo demanda</td></tr>
+                  <tr><td>Data Engineer / ML Engineer</td><td>$130</td><td>Dedicado / Parcial</td></tr>
+                  <tr><td>QA Automation Engineer</td><td>$80</td><td>Dedicado / Parcial</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="alert alert-tech mt-4" role="alert">
+              <strong>Respondemos en menos de 4 horas</strong> en días hábiles. Para urgencias, llámanos directo.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MAPA ============ -->
+    <section class="seccion-gris">
+      <div class="container">
+        <div class="titulo-seccion reveal">
+          <h2>¿Dónde Estamos?</h2>
+          <p class="text-center">Nuestra oficina principal en el corazón financiero de San Isidro.</p>
+        </div>
+        <div class="mapa">
+          <iframe
+            title="Mapa de ubicación de TechSolutions en San Isidro, Lima"
+            src="https://maps.google.com/maps?q=Av.%20Javier%20Prado%20Este%204200%2C%20San%20Isidro%2C%20Lima&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5>TechSolutions</h5>
+          <p>Transformación digital y software de alto nivel para empresas que buscan escalar con tecnología de vanguardia.</p>
+          <div class="redes">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://www.github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <h5>Navegación</h5>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h5>Contacto</h5>
+          <ul>
+            <li><i class="bi bi-geo-alt"></i> Av. Javier Prado Este 4200, San Isidro, Lima</li>
+            <li><i class="bi bi-telephone"></i> (01) 700-1234</li>
+            <li><i class="bi bi-envelope"></i> hola@techsolutions.pe</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy"><p>&copy; <span class="anio">2026</span> TechSolutions. Todos los derechos reservados.</p></div>
+    </div>
+  </footer>
+
+  <button id="btnArriba" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

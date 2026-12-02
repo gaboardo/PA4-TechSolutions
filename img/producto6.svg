@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <rect width="400" height="300" fill="#1e293b" />
+  <!-- French Press / Kit icon -->
+  <rect x="150" y="40" width="100" height="120" rx="4" fill="#f59e0b" opacity="0.3" stroke="#f59e0b" stroke-width="2" />
+  <path d="M150 80 Q130 80 130 100 Q130 120 150 120" fill="none" stroke="#f59e0b" stroke-width="2" />
+  <path d="M250 80 Q270 80 270 100 Q270 120 250 120" fill="none" stroke="#f59e0b" stroke-width="2" />
+  <line x1="160" y1="60" x2="240" y2="60" stroke="#f59e0b" stroke-width="2" />
+  <circle cx="200" cy="100" r="20" fill="#f59e0b" opacity="0.5" />
+  <line x1="200" y1="80" x2="200" y2="120" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+  <!-- Coffee bag -->
+  <rect x="110" y="170" width="70" height="90" rx="4" fill="#10b981" opacity="0.4" stroke="#10b981" stroke-width="2" />
+  <path d="M110 180 H180 M110 210 H180 M110 240 H180" stroke="#10b981" stroke-width="2" stroke-linecap="round" />
+  <rect x="220" y="170" width="70" height="90" rx="4" fill="#ec4899" opacity="0.4" stroke="#ec4899" stroke-width="2" />
+  <path d="M220 180 H290 M220 210 H290 M220 240 H290" stroke="#ec4899" stroke-width="2" stroke-linecap="round" />
+</svg>

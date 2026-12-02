@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" height="100%">
+  <rect width="960" height="540" fill="#0f172a" />
+  <circle cx="480" cy="270" r="160" fill="#2563eb" opacity="0.2" />
+  <circle cx="480" cy="270" r="60" fill="#06b6d4" opacity="0.9" />
+  <!-- Play triangle icon -->
+  <polygon points="465,240 510,270 465,300" fill="#ffffff" />
+  <text x="480" y="380" font-family="'Segoe UI', Roboto, sans-serif" font-weight="bold" font-size="28" fill="#ffffff" text-anchor="middle">Video Institucional TechSolutions</text>
+  <text x="480" y="420" font-family="'Segoe UI', Roboto, sans-serif" font-size="18" fill="#38bdf8" text-anchor="middle">Haz clic para reproducir la presentación</text>
+</svg>

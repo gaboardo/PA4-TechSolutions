@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <rect width="400" height="300" fill="#1e293b" />
+  <!-- Shield / Security icon -->
+  <path d="M200 40 C160 40 130 60 130 90 C130 115 160 170 200 200 C240 170 270 115 270 90 C270 60 240 40 200 40 Z" fill="#10b981" opacity="0.3" stroke="#10b981" stroke-width="3" />
+  <path d="M200 70 L180 95 L195 110 L200 115 L205 110 L220 95 Z" fill="#10b981" />
+  <text x="200" y="250" font-family="'Segoe UI', sans-serif" font-weight="bold" font-size="16" fill="#38bdf8" text-anchor="middle">ISO 27001 / GDPR</text>
+</svg>

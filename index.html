@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TechSolutions - Soluciones tecnológicas innovadoras para tu empresa. Desarrollo web, apps móviles, cloud computing y ciberseguridad.">
+  <title>TechSolutions | Innovación Tecnológica para tu Negocio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ CABECERA / MENÚ ============ -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-tech">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Tech<span>Solutions</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="productos.html">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item mt-3 mt-lg-0"><a class="btn btn-tech btn-sm" href="contacto.html">Solicitar Presupuesto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ BANNER HERO ============ -->
+    <section class="hero" id="banner">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-7 contenido">
+            <span class="etiqueta">Tecnología & Innovación · Perú</span>
+            <h1>Transformamos Ideas en <em>Soluciones Digitales</em></h1>
+            <p class="lead">Desarrollamos software a medida, apps móviles, infraestructura cloud y ciberseguridad para escalar tu negocio con tecnología de vanguardia.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="productos.html" class="btn btn-tech pulso">Ver Servicios</a>
+              <a href="nosotros.html" class="btn btn-tech-outline">Conócenos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CARRUSEL ============ -->
+    <section id="carrusel">
+      <div class="container">
+        <div class="titulo-seccion reveal">
+          <h2>Nuestra Esencia</h2>
+          <p>Un recorrido por nuestras áreas de especialización y el impacto que generamos.</p>
+        </div>
+        <div id="carruselInicio" class="carousel slide carousel-tech reveal" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-label="Diapositiva 1"></button>
+            <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+            <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="img/banner1.svg" class="d-block w-100" alt="Desarrollo web y software a medida">
+              <div class="carousel-caption"><h3>Desarrollo Web & Software</h3></div>
+            </div>
+            <div class="carousel-item">
+              <img src="img/banner2.svg" class="d-block w-100" alt="Apps móviles iOS y Android">
+              <div class="carousel-caption"><h3>Apps Móviles Nativas e Híbridas</h3></div>
+            </div>
+            <div class="carousel-item">
+              <img src="img/banner3.svg" class="d-block w-100" alt="Cloud computing y ciberseguridad">
+              <div class="carousel-caption"><h3>Cloud & Ciberseguridad</h3></div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFICIOS / DIFERENCIADORES ============ -->
+    <section class="seccion-gris" id="beneficios">
+      <div class="container">
+        <div class="titulo-seccion reveal">
+          <h2>¿Por qué elegir TechSolutions?</h2>
+        </div>
+        <div class="row g-4 text-center">
+          <article class="col-md-6 col-lg-3 beneficio">
+            <div class="icono-caja"><i class="bi bi-code-slash"></i></div>
+            <h3 class="h5">Código Limpio</h3>
+            <p>Arquitectura escalable, testing automatizado y documentación completa.</p>
+          </article>
+          <article class="col-md-6 col-lg-3 beneficio">
+            <div class="icono-caja"><i class="bi bi-shield-lock"></i></div>
+            <h3 class="h5">Seguridad First</h3>
+            <p>Implementamos estándares OWASP, ISO 27001 y cumplimiento GDPR.</p>
+          </article>
+          <article class="col-md-6 col-lg-3 beneficio">
+            <div class="icono-caja"><i class="bi bi-graph-up"></i></div>
+            <h3 class="h5">Rendimiento Óptimo</h3>
+            <p>Optimización de Core Web Vitals, carga < 2s y 99.9% uptime.</p>
+          </article>
+          <article class="col-md-6 col-lg-3 beneficio">
+            <div class="icono-caja"><i class="bi bi-headset"></i></div>
+            <h3 class="h5">Soporte 24/7</h3>
+            <p>Equipo dedicado, SLA garantizado y monitoreo proactivo continuo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS DESTACADOS ============ -->
+    <section id="destacados">
+      <div class="container">
+        <div class="titulo-seccion reveal">
+          <h2>Servicios Destacados</h2>
+          <p class="text-center">Los más solicitados por nuestros clientes empresariales.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card card-tech">
+              <div class="img-wrap"><img src="img/producto1.svg" class="card-img-top" alt="Desarrollo Web a Medida"><span class="badge-tech">Más solicitado</span></div>
+              <div class="card-body">
+                <h3 class="card-title h5">Desarrollo Web a Medida</h3>
+                <p class="card-text">Apps web escalables con React, Vue, Node.js, Python. Arquitectura limpia y UX excepcional.</p>
+                <span class="precio">Desde S/ 15,000</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card card-tech">
+              <div class="img-wrap"><img src="img/producto3.svg" class="card-img-top" alt="Cloud Computing"><span class="badge-tech">Enterprise</span></div>
+              <div class="card-body">
+                <h3 class="card-title h5">Cloud Computing & DevOps</h3>
+                <p class="card-text">Migración, arquitectura y gestión en AWS, Azure, GCP. CI/CD, Kubernetes, IaC.</p>
+                <span class="precio">Desde S/ 8,000/mes</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card card-tech">
+              <div class="img-wrap"><img src="img/producto2.svg" class="card-img-top" alt="Apps Móviles"><span class="badge-tech">Nuevo</span></div>
+              <div class="card-body">
+                <h3 class="card-title h5">Apps Móviles Nativas e Híbridas</h3>
+                <p class="card-text">iOS y Android con Swift, Kotlin, Flutter, React Native. Publicación en stores incluida.</p>
+                <span class="precio">Desde S/ 25,000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-5"><a href="productos.html" class="btn btn-tech">Ver Todos los Servicios</a></div>
+      </div>
+    </section>
+
+    <!-- ============ ESTADÍSTICAS ============ -->
+    <section class="seccion-oscura">
+      <div class="container">
+        <div class="row g-4 reveal">
+          <div class="col-6 col-md-3 stat"><div class="numero" data-contar="300">0</div><p>Proyectos Entregados</p></div>
+          <div class="col-6 col-md-3 stat"><div class="numero" data-contar="150">0</div><p>Clientes Satisfechos</p></div>
+          <div class="col-6 col-md-3 stat"><div class="numero" data-contar="25">0</div><p>Países con Presencia</p></div>
+          <div class="col-6 col-md-3 stat"><div class="numero" data-contar="50">0</div><p>Especialistas Certificados</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESO (lista ordenada) ============ -->
+    <section class="seccion-gris">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <h2>Cómo Trabajamos</h2>
+            <ol class="pasos mt-3">
+              <li><strong>Descubrimiento:</strong> Entendemos tu negocio, objetivos y usuarios.</li>
+              <li><strong>Diseño & Arquitectura:</strong> Prototipos, stack tecnológico y plan de trabajo.</li>
+              <li><strong>Desarrollo Ágil:</strong> Sprints de 2 semanas, entregas incrementales y code review.</li>
+              <li><strong>Testing & QA:</strong> Pruebas automatizadas, seguridad, rendimiento y accesibilidad.</li>
+              <li><strong>Despliegue & Soporte:</strong> CI/CD, monitoreo, mantenimiento y evolución continua.</li>
+            </ol>
+            <div class="alert alert-tech mt-4" role="alert">
+              <strong>Metodología:</strong> Scrum + DevOps. Transparencia total con tableros Jira/GitHub compartidos.
+            </div>
+          </div>
+          <div class="col-lg-6 reveal">
+            <img src="img/nosotros.svg" class="img-fluid img-marco" alt="Equipo TechSolutions colaborando">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VIDEO INSTITUCIONAL ============ -->
+    <section id="video-institucional">
+      <div class="container">
+        <div class="titulo-seccion reveal">
+          <h2>Conoce Más de Nosotros</h2>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-9 reveal">
+            <div class="video-wrap">
+              <video controls preload="metadata" poster="img/poster.svg">
+                <source src="video/techsolutions.mp4" type="video/mp4">
+                Tu navegador no soporta el elemento de video.
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5>TechSolutions</h5>
+          <p>Transformación digital y software de alto nivel para empresas que buscan escalar con tecnología de vanguardia.</p>
+          <div class="redes">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://www.github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <h5>Navegación</h5>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h5>Contacto</h5>
+          <ul>
+            <li><i class="bi bi-geo-alt"></i> Av. Javier Prado Este 4200, San Isidro, Lima</li>
+            <li><i class="bi bi-telephone"></i> (01) 700-1234</li>
+            <li><i class="bi bi-envelope"></i> hola@techsolutions.pe</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy"><p>&copy; <span class="anio">2026</span> TechSolutions. Todos los derechos reservados.</p></div>
+    </div>
+  </footer>
+
+  <button id="btnArriba" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
