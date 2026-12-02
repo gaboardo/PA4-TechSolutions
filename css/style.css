@@ -204,13 +204,12 @@ section { padding: 5rem 0; }
   border: 6px solid #fff;
   box-shadow: var(--sombra);
 }
-.carousel-tech img { height: 420px; object-fit: cover; }
+.carousel-tech img { height: 420px; object-fit: contain; }
 .carousel-tech .carousel-caption {
   background: rgba(15, 23, 42, 0.7);
-  border-radius: 8px;
-  padding: 0.5rem 0.8rem;
-  bottom: 1rem;
-  max-width: 90%;
+  border-radius: 12px;
+  padding: 0.8rem 1.2rem;
+  bottom: 1.5rem;
 }
 .carousel-tech .carousel-caption h3 { color: var(--blanco); font-size: 1.5rem; margin: 0; }
 
@@ -433,10 +432,7 @@ footer ul li { margin-bottom: 0.4rem; }
 }
 @media (max-width: 575.98px) {
   .carousel-tech img { height: 240px; max-width: 100%; }
-  .carousel-tech .carousel-caption h3 { font-size: 0.9rem; }
+  .carousel-tech .carousel-caption h3 { font-size: 1.1rem; }
   .caja-form { padding: 1.4rem; }
   .hero::before { display: none; }
-}
-@media (max-width: 767.98px) and (min-width: 576px) {
-  .carousel-tech .carousel-caption h3 { font-size: 1.1rem; }
 }
