@@ -19,7 +19,7 @@
 
 /* Reset y Base */
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
 
 body {
   font-family: "Inter", sans-serif;
@@ -27,6 +27,7 @@ body {
   line-height: 1.7;
   color: var(--azul);
   background-color: var(--blanco);
+  overflow-x: hidden;
 }
 
 h1, h2, h3, h4, h5 {
@@ -422,14 +423,15 @@ footer ul li { margin-bottom: 0.4rem; }
 /* Responsive */
 @media (max-width: 991.98px) {
   section { padding: 3.5rem 0; }
-  .carousel-tech img { height: 320px; }
+  .carousel-tech img { height: 320px; max-width: 100%; }
   .hero { min-height: 70vh; text-align: center; }
   .hero .lead { margin-inline: auto; }
+  .hero::before { display: none; }
   .navbar-tech .nav-link.active::after,
   .navbar-tech .nav-link:hover::after { width: 100%; left: 0; }
 }
 @media (max-width: 575.98px) {
-  .carousel-tech img { height: 240px; }
+  .carousel-tech img { height: 240px; max-width: 100%; }
   .carousel-tech .carousel-caption h3 { font-size: 1.1rem; }
   .caja-form { padding: 1.4rem; }
   .hero::before { display: none; }
