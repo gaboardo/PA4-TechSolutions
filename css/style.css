@@ -207,11 +207,11 @@ section { padding: 5rem 0; }
 .carousel-tech img { height: 420px; object-fit: cover; }
 .carousel-tech .carousel-caption {
   background: rgba(15, 23, 42, 0.7);
-  border-radius: 12px;
-  padding: 0.8rem 1.2rem;
-  bottom: 1.5rem;
+  border-radius: 8px;
+  padding: 0.5rem 0.8rem;
+  bottom: 1rem;
 }
-.carousel-tech .carousel-caption h3 { color: var(--blanco); font-size: 1.5rem; margin: 0; }
+.carousel-tech .carousel-caption h3 { color: var(--blanco); font-size: 1.5rem; margin: 0; white-space: nowrap; }
 
 /* Tarjetas (Cards) */
 .card-tech {
