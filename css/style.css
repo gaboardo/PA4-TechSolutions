@@ -425,6 +425,8 @@ footer ul li { margin-bottom: 0.4rem; }
   .carousel-tech img { height: 320px; }
   .hero { min-height: 70vh; text-align: center; }
   .hero .lead { margin-inline: auto; }
+  .navbar-tech .nav-link.active::after,
+  .navbar-tech .nav-link:hover::after { width: 100%; left: 0; }
 }
 @media (max-width: 575.98px) {
   .carousel-tech img { height: 240px; }
