@@ -70,24 +70,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  // Botones Agregar (productos.html)
-  var zonaAlertas = document.getElementById("zonaAlertas");
-  var contador = document.getElementById("contadorCarrito");
-  var total = 0;
-  document.querySelectorAll(".btn-agregar").forEach(function (b) {
-    b.addEventListener("click", function () {
-      total++;
-      if (contador) contador.textContent = total;
-      if (zonaAlertas) {
-        var nombre = b.getAttribute("data-nombre");
-        zonaAlertas.innerHTML =
-          '<div class="alert alert-tech alert-dismissible fade show" role="alert">' +
-          '<strong>¡Listo!</strong> Agregaste "' + nombre + '" a tu pedido.' +
-          '<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button></div>';
-      }
-    });
-  });
-
   // Formulario contacto (contacto.html)
   var form = document.getElementById("formContacto");
   if (form) {
